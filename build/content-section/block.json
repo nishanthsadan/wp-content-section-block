@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "content-section-block/content-section",
+	"version": "1.0.0",
+	"title": "Content Section",
+	"category": "design",
+	"icon": "layout",
+	"description": "A flexible content section with heading, description, CTA, and optional feature cards.",
+	"keywords": [ "content", "section", "hero", "cta", "layout" ],
+	"textdomain": "content-section-block",
+	"attributes": {
+		"heading":         { "type": "string", "default": "" },
+		"description":     { "type": "string", "default": "" },
+		"ctaText":         { "type": "string", "default": "" },
+		"ctaUrl":          { "type": "string", "default": "" },
+		"layout":          { "type": "string", "default": "text-left" },
+		"backgroundColor": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": { "background": true, "text": true },
+		"spacing": { "padding": true, "margin": true },
+		"anchor": true,
+		"className": true
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle":  "file:./index.css",
+	"style":        "file:./style-index.css"
+}

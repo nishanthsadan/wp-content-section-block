@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "content-section-block/content-card",
+	"version": "1.0.0",
+	"title": "Content Card",
+	"category": "design",
+	"icon": "index-card",
+	"description": "A feature card. Place inside a Content Section block.",
+	"keywords": [ "card", "feature", "icon" ],
+	"textdomain": "content-section-block",
+	"parent": [ "content-section-block/content-section" ],
+	"attributes": {
+		"icon":  { "type": "string", "default": "⭐" },
+		"title": { "type": "string", "default": "" },
+		"body":  { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle":  "file:./index.css"
+}
